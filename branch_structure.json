@@ -1,0 +1,15 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "feature/implement-stream-events-reconciliation-logging",
+    "main"
+  ],
+  "parent": {
+    "feature/implement-stream-events-reconciliation-logging": "main",
+    "main": null
+  },
+  "order": [
+    "main",
+    "feature/implement-stream-events-reconciliation-logging"
+  ]
+}
