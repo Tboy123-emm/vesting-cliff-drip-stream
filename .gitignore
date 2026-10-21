@@ -33,3 +33,4 @@ frontend/test-results/
 *.tfplan
 *.tfvars.local
 terraform/drift-plan.txt
+config.bat
